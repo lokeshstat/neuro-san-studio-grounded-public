@@ -202,6 +202,12 @@ TopicMemory.json
 # Generated agent networks by the designer
 registries/generated/
 
+# Local/generated grounding data. Keep tools/config shareable, but do not commit
+# source data payloads.
+coded_tools/generated/**/*.json
+coded_tools/generated/**/*.txt
+coded_tools/final_master_data.json
+
 # Persistent memory tool default root (per-user, per-agent memory files)
 memory/
 
